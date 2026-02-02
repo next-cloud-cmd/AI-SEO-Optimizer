@@ -1,0 +1,8 @@
+{
+  "name": "AI SEO Optimizer",
+  "description": "An advanced platform for analyzing websites and improving visibility in AI-powered search engines with a continuous self-improvement mechanism.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
